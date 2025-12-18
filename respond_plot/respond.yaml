@@ -1,0 +1,7 @@
+# -*- coding: utf-8 -*-
+exchange_id: CZCE
+date: '20240111'
+respond_list: SR403 SR405 SR407 SR409
+if_png: False
+inquiry_id_list:
+plot_opt_code_list: 

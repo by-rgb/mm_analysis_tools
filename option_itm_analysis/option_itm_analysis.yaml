@@ -1,0 +1,7 @@
+# -*- coding: utf-8 -*-
+start: '20240111'
+end: '20240201'
+exchange_id: CZCE
+contract_list: 'SR403 SR405 SR407 SR409'
+contract_k_list: '6500 6500 6500 6500'
+

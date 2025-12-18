@@ -1,0 +1,16 @@
+date: 20231211
+target: ru2403 # 目标合约
+tar_strat_num: '32' # 该合约对应的激进价差策略在qwin中的编号
+major: ru2405 # 主力合约
+maj_strat_num: '32' # 因为目标合约报价参考了主力，所以主力合约对应的激进价差策略在qwin中的编号
+exchange_id: SHFE # 交易所
+param_1_window: 30 # 30s
+param_1_window_long: 10min # 当前定的是10分钟
+param_1_ratio_lower: 0 # 成交量变动比值的第一个分段点。
+param_1_ratio_upper: 1.2 # 成交量变动比值的第二个分段点。
+param_2_window: 60s # 计算中价变动的滑动窗口的大小
+param_2_change_lower: 0 # 中价变动的第一个分段点
+param_2_change_upper: 7 # 中价变动的第二个分段点
+param_3_window: 30s # 计算亏损的滑动窗口大小
+param_3_loss_lower: 300 # 亏损的第一个分段点
+param_3_loss_upper: 2100 # 亏损的第二个分段点

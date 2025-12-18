@@ -1,0 +1,5 @@
+# -*- coding: utf-8 -*-
+exchange_id: CZCE
+start_date: '20240111'
+end_date: '20240119'
+main_future_contract: SR405

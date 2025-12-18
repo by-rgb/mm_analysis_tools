@@ -1,0 +1,11 @@
+exchange_id: SHFE
+contract_1: ag2402
+# 如果仅查看一个合约不同策略的对比，可将contract_2置为空
+contract_2:
+date: 20231128
+# 以下为qwin中的策略对应编号
+# 可同时为空，即不指定策略，但不可其中一个为空
+# 计算的时间差是以strat_2的本地时间戳减去strat_1的本地时间戳。
+strat_1: 6
+strat_2: 30
+threshold: 20
